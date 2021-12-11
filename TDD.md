@@ -87,5 +87,17 @@ Pemain dapat melakukan _save_ secara lokal yang akan disimpan pada perangkat pem
 ## 3.6 Firebase Analytic
 Firebase Analytic memungkinkan _developer_ untuk melakukan _tracking_ pada aktivitas pemain tergantung dari parameter apa saja yang ingin dilacak.
 
+# 4. Technical Design
+## 4.1 Class Diagram
+![](https://camo.githubusercontent.com/c90473b85165b9d52b2ba3c786c437e39d2b15aac9b898a822981bf1c2fd817a/68747470733a2f2f692e696d6775722e636f6d2f6c6f61686258662e6a7067)
 
+## 4.2 Activity Diagram
+![](https://camo.githubusercontent.com/1aecd718975b2cfcc4bb7a0f86cbad117dffaa920efa08f937d9d48f5fcadfff/68747470733a2f2f692e696d6775722e636f6d2f51495649784f352e6a7067)
+
+# 5. Administrative Data
+## 5.1 Others
+| Category | Value | Note |
+| --- | --- | --- |
+| Firebase | ivanlianto59@gmail.com | Email Firebase |
+| Username | Ivan Lianto | Repository Owner |
 
